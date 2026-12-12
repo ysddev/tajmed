@@ -17,7 +17,7 @@
   <meta property="og:title" content="Nervia — медтехника, IT и 3D для клиник">
   <meta property="og:description" content="Сервис медоборудования и ISO, CRM и автоматизация клиник, 3D-модели для печати и визуализации. Дистанционно и с выездом.">
   <meta property="og:url" content="https://nervia.tech/">
-  <meta property="og:image" content="https://nervia.tech/og.jpg?v=2">
+  <meta property="og:image" content="https://nervia.tech/og.jpg?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Nervia — медтехника, IT и 3D для клиник">
@@ -25,7 +25,7 @@
   <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://nervia.tech/#org","name":"Nervia","url":"https://nervia.tech/","logo":"https://nervia.tech/favicon.png","slogan":"Нервная система вашей клиники","email":"vafo000051@gmail.com","telephone":"+992888110028","member":[{"@id":"https://nervia.tech/#vafo"}]},
-{"@type":"Person","@id":"https://nervia.tech/#vafo","name":"Вафо Шеров","alternateName":"Vafo Sherov","jobTitle":"Биомедицинский инженер","image":"https://nervia.tech/vafo-ct-service-hq.jpg","worksFor":{"@id":"https://nervia.tech/#org"},"knowsLanguage":["tg","ru","en","de"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Белорусский национальный технический университет"}},
+{"@type":"Person","@id":"https://nervia.tech/#vafo","name":"Вафо Шеров","alternateName":"Vafo Sherov","jobTitle":"Биомедицинский инженер","worksFor":{"@id":"https://nervia.tech/#org"},"knowsLanguage":["tg","ru","en","de"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Белорусский национальный технический университет"}},
 {"@type":"ProfessionalService","@id":"https://nervia.tech/#service","name":"Nervia","url":"https://nervia.tech/","image":"https://nervia.tech/og.jpg","telephone":"+992888110028","email":"vafo000051@gmail.com","parentOrganization":{"@id":"https://nervia.tech/#org"},"address":{"@type":"PostalAddress","addressCountry":"TJ"},"areaServed":"Worldwide","availableLanguage":["ru","tg","en","de"],
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Услуги Nervia","itemListElement":[
 {"@type":"OfferCatalog","name":"Мединженерия","itemListElement":[
@@ -133,8 +133,12 @@ button { cursor: pointer; }
 .photo figcaption { margin-top: 8px; color: var(--muted); font-size: .84rem; line-height: 1.35; }
 .photo--hero { padding: 0 0 13px 13px; }
 .photo--hero::before { content: ""; position: absolute; inset: 14px 14px 30px 0; border: 1px solid #78B9BF; border-radius: 21px; }
-.photo--hero .photo-frame { aspect-ratio: 4 / 5; border-radius: 21px; box-shadow: 0 18px 48px #12354C18; --pos: 50% 35%; }
-.photo--hero figcaption { position: relative; }
+.photo--hero .photo-frame { aspect-ratio: 4 / 5; border-radius: 21px; box-shadow: 0 24px 60px #12354C22; }
+.hero-badge { position: absolute; z-index: 2; display: flex; align-items: center; gap: 9px; margin: 0; padding: 11px 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); box-shadow: 0 12px 32px #12354C1F; color: var(--ink); font-size: .84rem; font-weight: 700; line-height: 1.3; }
+.hero-badge span { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #18B27A; box-shadow: 0 0 0 4px #18B27A26; }
+.hero-badge--top { top: 28px; left: -26px; }
+.hero-badge--bottom { right: -18px; bottom: 44px; flex-direction: column; align-items: flex-start; gap: 2px; font-weight: 600; color: var(--muted); }
+.hero-badge--bottom b { color: var(--accent); font-size: .95rem; }
 
 .facts { position: relative; margin-top: -28px; }
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: 0 12px 35px #12354C0D; }
@@ -144,20 +148,20 @@ button { cursor: pointer; }
 .stats dd { margin-top: 9px; color: var(--muted); font-size: clamp(.78rem, 1.35vw, .98rem); line-height: 1.35; }
 
 .direction { scroll-margin-top: calc(var(--header-height) + 16px); }
-.direction + .direction { margin-top: clamp(44px, 6vw, 72px); }
-.direction-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 40px; align-items: end; margin-bottom: 18px; }
+.direction + .direction { margin-top: clamp(56px, 7vw, 96px); }
+.direction-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 40px; align-items: end; margin-bottom: 22px; }
 .direction-tag { display: inline-flex; gap: 10px; align-items: center; margin-bottom: 10px; color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .direction-tag b { display: grid; place-items: center; min-width: 34px; height: 24px; border: 1px solid #8AC7CD; border-radius: 999px; font-size: .72rem; }
 .direction-head h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); letter-spacing: -.03em; }
 .direction-head p { color: var(--muted); }
-.service-list { display: grid; gap: 11px; }
-.service-card { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.25fr) minmax(0, .74fr); align-items: center; gap: 20px; min-width: 0; padding: clamp(18px, 2.45vw, 32px); border: 1px solid var(--line); border-left: 4px solid #8AC7CD; border-radius: 14px; background: var(--panel); }
-.service-card:hover { border-left-color: var(--accent); }
-.service-head h4 { margin-bottom: 12px; font-size: clamp(1.05rem, 1.7vw, 1.25rem); }
-.service-card p { color: var(--muted); max-width: 62ch; }
+.service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.service-card { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: clamp(20px, 2.4vw, 30px); border: 1px solid var(--line); border-radius: 16px; background: var(--panel); transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+.service-card:hover { border-color: #8AC7CD; box-shadow: 0 14px 34px #12354C12; transform: translateY(-2px); }
+.service-head h4 { margin-bottom: 10px; font-size: clamp(1.08rem, 1.6vw, 1.24rem); letter-spacing: -.01em; }
+.service-card p { color: var(--muted); max-width: 62ch; font-size: .97rem; }
 .modes { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
 .modes li { padding: 4px 9px; color: var(--accent); border-radius: 999px; background: var(--tint); font-size: .72rem; font-weight: 700; line-height: 1.35; }
-.service-action { display: block; max-width: 25ch; color: var(--accent); font-weight: 750; line-height: 1.45; }
+.service-action { display: block; margin-top: auto; padding-top: 4px; color: var(--accent); font-weight: 750; line-height: 1.45; }
 .service-action span { margin-left: 6px; white-space: nowrap; }
 .service-action:hover { text-decoration-thickness: 2px; }
 .direction-note { display: flex; gap: 10px; align-items: baseline; margin-top: 12px; color: var(--muted); font-size: .86rem; }
@@ -174,7 +178,7 @@ button { cursor: pointer; }
 .date { color: var(--accent); font-size: .83rem; font-weight: 750; }
 .timeline h4 { margin: 5px 0 6px; }
 .timeline li > p:last-child, .credential li, .credential p:not(.date) { color: var(--muted); }
-.photo--analyzer .photo-frame { aspect-ratio: 1.2; }
+.photo--analyzer .photo-frame { aspect-ratio: 6 / 5; }
 .credentials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(30px, 5vw, 54px); align-items: start; }
 .credential { min-width: 0; padding: clamp(18px, 2.4vw, 28px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .credential h4 { margin-bottom: 13px; }
@@ -192,7 +196,7 @@ button { cursor: pointer; }
 .steps p { margin-top: 9px; color: var(--muted); font-size: .94rem; }
 .remote { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr) auto; align-items: center; gap: clamp(18px, 3vw, 36px); margin-top: 24px; padding: clamp(16px, 2.4vw, 28px); border-radius: var(--radius); background: var(--tint); }
 .remote-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
-.direction-photo { margin: 0 0 14px; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--photo-bg); }
+.direction-photo { margin: 0 0 14px; box-shadow: 0 14px 40px #12354C10; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--photo-bg); }
 .direction-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: var(--pos, center); }
 #three-d .direction-photo img { --pos: 30% 45%; }
 .remote p { max-width: 70ch; margin-top: 10px; color: var(--muted); }
@@ -211,17 +215,25 @@ button { cursor: pointer; }
 .request-form textarea { resize: vertical; }
 .request-form :is(input, textarea)::placeholder { color: var(--muted); opacity: 1; }
 .form-hint { color: var(--muted); font-size: .84rem; }
-.footer { padding-block: 25px; border-top: 1px solid var(--line); background: var(--bg); color: var(--muted); font-size: .87rem; }
-.footer a { color: var(--accent); font-weight: 700; }
+.footer { padding-block: clamp(48px, 6vw, 72px) 28px; background: var(--ink); color: #B8C7D3; font-size: .92rem; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, .8fr); gap: 32px clamp(24px, 5vw, 72px); }
+.footer .brand { color: #fff; }
+.footer .brand small { color: #8FA6B6; }
+.footer .monogram { background: #fff; color: var(--ink); }
+.footer .monogram i { color: var(--accent); }
+.footer-brand p { max-width: 42ch; margin-top: 16px; line-height: 1.6; }
+.footer-col { display: grid; align-content: start; gap: 9px; }
+.footer-col h2 { margin-bottom: 4px; color: #fff; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.footer-col a { color: #D5E1EA; text-decoration: none; }
+.footer-col a:hover { color: #fff; text-decoration: underline; }
+.footer-bottom { grid-column: 1 / -1; margin-top: 12px; padding-top: 22px; border-top: 1px solid #FFFFFF1F; color: #8FA6B6; font-size: .84rem; }
+.footer-bottom a { color: #5FD3CF; font-weight: 700; }
 
 @media (max-width: 1050px) {
   .container { width: calc(100% - 56px); }
   .site-nav { gap: 15px; }
 }
-@media (max-width: 940px) {
-  .service-card { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 12px 20px; }
-  .service-action { grid-column: 2; }
-}
+
 @media (max-width: 860px) {
   :root { --header-height: 60px; }
   html { scroll-padding-bottom: calc(var(--mobile-bar) + env(safe-area-inset-bottom) + 12px); }
@@ -240,6 +252,10 @@ button { cursor: pointer; }
   .credentials { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .partner { flex-direction: column; align-items: flex-start; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+  .hero-badge--top { left: 14px; top: 14px; }
+  .hero-badge--bottom { right: 14px; bottom: 30px; }
   .remote { grid-template-columns: 1fr; justify-items: start; }
   .direction-photo img { aspect-ratio: 16 / 9; }
 }
@@ -255,9 +271,11 @@ button { cursor: pointer; }
   .photo--hero { padding-left: 9px; }
   .facts { margin-top: -21px; }
   .stats div { padding: 13px 10px; }
-  .service-card { grid-template-columns: 1fr; gap: 12px; }
-  .service-action { grid-column: auto; max-width: none; }
+  .service-list { grid-template-columns: 1fr; gap: 10px; }
+  .service-card { gap: 12px; }
   .credentials, .form-pair { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .hero-badge { font-size: .78rem; padding: 9px 12px; }
   .steps { grid-template-columns: 1fr; gap: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -305,9 +323,10 @@ button { cursor: pointer; }
         </div>
         <figure class="photo photo--hero">
           <div class="photo-frame">
-            <img src="vafo-ct-service-hq.jpg" width="600" height="800" alt="Инженер Nervia Вафо Шеров на сервисе компьютерного томографа" fetchpriority="high">
+            <img src="img/hero-600.webp" srcset="img/hero-600.webp 600w, img/hero-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 480px" width="1200" height="1500" alt="Современная медицинская лаборатория с анализаторами и микроскопом" fetchpriority="high">
           </div>
-          <figcaption>Сервис компьютерного томографа · инженер Вафо Шеров</figcaption>
+          <p class="hero-badge hero-badge--top"><span aria-hidden="true"></span>Онлайн-диагностика по фото и видео</p>
+          <p class="hero-badge hero-badge--bottom"><b>КТ · рентген · УЗИ · ЭКГ</b>и лабораторная техника</p>
         </figure>
       </div>
     </section>
@@ -502,9 +521,8 @@ button { cursor: pointer; }
           </div>
           <figure class="photo photo--analyzer">
             <div class="photo-frame">
-              <img src="vafo-analyzer-service-hq.jpg" width="800" height="688" alt="Вафо Шеров на сервисе лабораторного анализатора" loading="lazy" decoding="async">
+              <img src="img/lab-600.webp" srcset="img/lab-600.webp 600w, img/lab-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 520px" width="1200" height="1000" alt="Лабораторные микроскопы на рабочем столе" loading="lazy" decoding="async">
             </div>
-            <figcaption>Сервис лабораторного анализатора</figcaption>
           </figure>
         </div>
         <div class="credentials">
@@ -622,7 +640,30 @@ button { cursor: pointer; }
     </section>
   </main>
   <footer class="footer">
-    <div class="container">© 2026 Nervia · медтехника, IT и 3D. Разработан с душой студией <a href="https://ysddev.com" target="_blank" rel="noopener">YSD DEV</a></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#main" aria-label="Nervia — наверх">
+          <span class="monogram" aria-hidden="true">N<i>.</i></span>
+          <span><strong>Nervia</strong><small>медтехника · IT · 3D</small></span>
+        </a>
+        <p>Нервная система вашей клиники: оборудование, программы и 3D — одна команда. Дистанционно по всему миру, выезд по согласованию.</p>
+      </div>
+      <nav class="footer-col" aria-label="Направления">
+        <h2>Направления</h2>
+        <a href="#engineering">Мединженерия и ISO</a>
+        <a href="#digital">CRM и автоматизация</a>
+        <a href="#three-d">3D-моделирование и печать</a>
+        <a href="#team">Команда</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакты</h2>
+        <a href="tel:+992888110028">+992 888 11 00 28</a>
+        <a href="mailto:vafo000051@gmail.com">vafo000051@gmail.com</a>
+        <a href="https://wa.me/992888110028" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://t.me/+992888110028" target="_blank" rel="noopener">Telegram</a>
+      </div>
+      <p class="footer-bottom">© 2026 Nervia · медтехника, IT и 3D. Разработан с душой студией <a href="https://ysddev.com" target="_blank" rel="noopener">YSD DEV</a></p>
+    </div>
   </footer>
   <nav class="mobile-contact" aria-label="Быстрая связь">
     <a href="https://wa.me/992888110028" target="_blank" rel="noopener">WhatsApp</a>
