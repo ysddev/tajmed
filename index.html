@@ -290,6 +290,15 @@ button { cursor: pointer; }
 .currency-switch button[aria-pressed="true"] { border-color: var(--accent); background: var(--tint); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .currency-switch button b { font-weight: 800; }
 .section-heading .currency + .pricing-note { margin-top: 14px; }
+:root { --cta: #1C4F8C; --cta-hover: #163F70; }
+.button-primary:hover { background: var(--cta-hover); }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px; }
+.footer-bottom p { margin: 0; }
+.footer-credit { margin-left: auto !important; text-align: right; }
+@media (max-width: 540px) {
+  .footer-bottom { flex-direction: column; }
+  .footer-credit { margin-left: 0 !important; text-align: left; }
+}
 .footer-langs { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; }
 .footer-langs a { color: #D5E1EA; font-size: .86rem; text-decoration: none; }
 .footer-langs a:hover, .footer-langs a[aria-current="page"] { color: #fff; text-decoration: underline; }
@@ -723,7 +732,7 @@ button { cursor: pointer; }
         <a href="https://wa.me/992888110028" target="_blank" rel="noopener">WhatsApp</a>
         <a href="https://t.me/+992888110028" target="_blank" rel="noopener">Telegram</a>
       </div>
-      <p class="footer-bottom">© 2026 Nervia · медтехника, IT и 3D. Разработан с душой студией <a href="https://ysddev.com" target="_blank" rel="noopener">YSD DEV</a></p>
+      <div class="footer-bottom"><p>© 2026 Nervia · медтехника, IT и 3D.</p><p class="footer-credit">Разработан с душой студией <a href="https://ysddev.com" target="_blank" rel="noopener">YSD DEV</a></p></div>
     </div>
   </footer>
   <nav class="mobile-contact" aria-label="Быстрая связь">
