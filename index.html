@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#F6FAFC">
   <link rel="canonical" href="https://nervia.tech/">
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
@@ -17,14 +17,14 @@
   <meta property="og:title" content="Nervia — медтехника, IT и 3D для клиник">
   <meta property="og:description" content="Сервис медоборудования и ISO, CRM и автоматизация клиник, 3D-модели для печати и визуализации. Дистанционно и с выездом.">
   <meta property="og:url" content="https://nervia.tech/">
-  <meta property="og:image" content="https://nervia.tech/og.jpg?v=3">
+  <meta property="og:image" content="https://nervia.tech/og.jpg?v=4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Nervia — медтехника, IT и 3D для клиник">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://nervia.tech/#org","name":"Nervia","url":"https://nervia.tech/","logo":"https://nervia.tech/favicon.png","slogan":"Нервная система вашей клиники","email":"vafo000051@gmail.com","telephone":"+992888110028","member":[{"@id":"https://nervia.tech/#vafo"}]},
+{"@type":"Organization","@id":"https://nervia.tech/#org","name":"Nervia","url":"https://nervia.tech/","logo":"https://nervia.tech/img/nervia-logo-512.png","slogan":"Нервная система вашей клиники","email":"vafo000051@gmail.com","telephone":"+992888110028","member":[{"@id":"https://nervia.tech/#vafo"}]},
 {"@type":"Person","@id":"https://nervia.tech/#vafo","name":"Вафо Шеров","alternateName":"Vafo Sherov","jobTitle":"Биомедицинский инженер","worksFor":{"@id":"https://nervia.tech/#org"},"knowsLanguage":["tg","ru","en","de"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Белорусский национальный технический университет"}},
 {"@type":"ProfessionalService","@id":"https://nervia.tech/#service","name":"Nervia","url":"https://nervia.tech/","image":"https://nervia.tech/og.jpg","telephone":"+992888110028","email":"vafo000051@gmail.com","parentOrganization":{"@id":"https://nervia.tech/#org"},"address":{"@type":"PostalAddress","addressCountry":"TJ"},"areaServed":"Worldwide","availableLanguage":["ru","tg","en","de"],
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Услуги Nervia","itemListElement":[
@@ -96,10 +96,8 @@ button { cursor: pointer; }
 .header-inner { min-height: calc(var(--header-height) - 1px); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand, .site-nav { display: flex; align-items: center; gap: clamp(12px, 2vw, 28px); }
 .brand { gap: 10px; text-decoration: none; line-height: 1.1; }
-.brand strong { display: block; font-size: 1.12rem; font-weight: 750; letter-spacing: -.01em; }
-.brand small { display: block; color: var(--muted); font-size: .7rem; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; }
-.monogram { display: flex; align-items: center; justify-content: center; width: 40px; aspect-ratio: 1; flex: none; border-radius: 12px; background: var(--ink); color: #fff; font-weight: 800; font-size: 1.05rem; }
-.monogram i { font-style: normal; color: #5FD3CF; }
+.brand-logo { display: block; width: auto; height: 46px; margin-left: -4px; }
+.footer .brand-logo { height: 52px; }
 .site-nav { font-size: .91rem; font-weight: 650; }
 .site-nav a { text-decoration: none; }
 .site-nav a:hover { text-decoration: underline; }
@@ -226,9 +224,6 @@ button { cursor: pointer; }
 .footer { padding-block: clamp(48px, 6vw, 72px) 28px; background: var(--ink); color: #B8C7D3; font-size: .92rem; }
 .footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr) minmax(0, .8fr); gap: 32px clamp(24px, 5vw, 72px); }
 .footer .brand { color: #fff; }
-.footer .brand small { color: #8FA6B6; }
-.footer .monogram { background: #fff; color: var(--ink); }
-.footer .monogram i { color: var(--accent); }
 .footer-brand p { max-width: 42ch; margin-top: 16px; line-height: 1.6; }
 .footer-col { display: grid; align-content: start; gap: 9px; }
 .footer-col h2 { margin-bottom: 4px; color: #fff; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
@@ -248,7 +243,7 @@ button { cursor: pointer; }
   body { padding-bottom: calc(var(--mobile-bar) + env(safe-area-inset-bottom)); }
   .container { width: calc(100% - 40px); }
   .site-nav, .header-contact { display: none; }
-  .monogram { width: 34px; }
+  .brand-logo { height: 40px; }
   .mobile-contact { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); position: fixed; z-index: 9; inset: auto 0 0; min-height: calc(var(--mobile-bar) + env(safe-area-inset-bottom)); padding: 7px max(10px, env(safe-area-inset-right)) calc(7px + env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left)); border-top: 1px solid var(--line); background: var(--panel); box-shadow: 0 -3px 16px #0001; }
   .mobile-contact a { display: grid; place-items: center; min-height: 44px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: .86rem; }
   .mobile-contact a + a { border-left: 1px solid var(--line); }
@@ -301,8 +296,7 @@ button { cursor: pointer; }
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#main" aria-label="Nervia — на главную">
-        <span class="monogram" aria-hidden="true">N<i>.</i></span>
-        <span><strong>Nervia</strong><small>медтехника · IT · 3D</small></span>
+        <img class="brand-logo" src="img/nervia-logo.svg" width="480" height="144" alt="Nervia">
       </a>
       <nav class="site-nav" aria-label="Разделы сайта">
         <a href="#engineering">Мединженерия</a>
@@ -691,8 +685,7 @@ button { cursor: pointer; }
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#main" aria-label="Nervia — наверх">
-          <span class="monogram" aria-hidden="true">N<i>.</i></span>
-          <span><strong>Nervia</strong><small>медтехника · IT · 3D</small></span>
+          <img class="brand-logo" src="img/nervia-logo-white.svg" width="480" height="144" alt="Nervia" loading="lazy">
         </a>
         <p>Нервная система вашей клиники: оборудование, программы и 3D — одна команда. Дистанционно по всему миру, выезд по согласованию.</p>
       </div>

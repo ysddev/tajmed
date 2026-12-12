@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="144" viewBox="0 0 480 144">
+<g transform="translate(13 8.503496503496507) scale(1.0582750582750582)">
+<g transform="translate(-0.6000000000000014 -0.6000000000000014) scale(1.01)">
+<defs><mask id="cut-02-origami" maskUnits="userSpaceOnUse" x="-4" y="-4" width="128" height="128"><rect x="-4" y="-4" width="128" height="128" fill="#FFFFFF" opacity="1"/><path fill="none" d="M3 7 68 55 42 69 78 72 82 35M49 66 4 8" stroke="#000000" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="miter"/><circle cx="89.5" cy="39.2" r="1.55" fill="#000000"/></mask></defs><g mask="url(#cut-02-origami)"><path fill="#FFFFFF" d="M4 8 55 27 68 55 82 35 94 35 118 46 92 44 78 72 9 111 42 69 22 58Z"/><path fill="#FFFFFF" d="M4 8 55 27 68 55Z"/><path fill="#FFFFFF" d="M4 8 68 55 49 66Z"/><path fill="#FFFFFF" d="M4 8 49 66 22 58Z"/><path fill="#FFFFFF" d="M43 69 68 55 82 35 78 72Z"/><path fill="#FFFFFF" d="M9 111 43 69 78 72Z"/><path fill="#FFFFFF" d="M78 72 82 35 92 44Z"/><path fill="#FFFFFF" d="M82 35H94L118 46 92 44Z"/><path fill="#FFFFFF" d="M28 112 48 93 66 83 46 106Z"/></g>
+</g><g transform="translate(134 24) scale(1)">
+<g transform="translate(0 0) scale(1)">
+<path fill="#FFFFFF" d="M0 71V1H13.6L46.8 47V1H60V71H47L13.3 24.7V71Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(68 0) scale(1)">
+<path fill="#FFFFFF" d="M52 49H12C12.6 57.4 17.6 61.8 26.7 61.8H30C35.7 61.8 39.1 60.3 42.8 56.9L50 64.5C45.5 69.7 39 72 29.8 72H25.4C8.5 72 0 62.9 0 47V42.5C0 26.3 9.2 17.7 25.2 17.7H28C43.4 17.7 52 26.2 52 42.8ZM12.3 40H40C39.7 31.7 35.1 27.8 27.6 27.8H25.7C17.9 27.8 13.2 31.9 12.3 40Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(128 0) scale(1)">
+<path fill="#FFFFFF" d="M0 71V19H11.9V27.9C15.3 21.6 20.5 18.2 29.7 18.2H32.1V30.8H28.3C18.7 30.8 12.4 36.7 12.4 47.4V71Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(162 0) scale(1)">
+<path fill="#FFFFFF" d="M0 19H13.4L27.4 57.3 41.5 19H54.5L33.6 71H20.7Z" fill-rule="evenodd"/>
+</g>
+<path fill="#FFFFFF" d="M222 13V0H235V7L229 13Z"/>
+<g transform="translate(222 0) scale(1)">
+<path fill="#FFFFFF" d="M0 19H12.4V71H0Z" fill-rule="evenodd"/>
+</g>
+<g transform="translate(242.5 0) scale(1)">
+<path fill="#FFFFFF" d="M52.5 71H40.3V65Q35.1 72 23.2 72C8.8 72 0 62.5 0 47V42.7C0 27.1 9.2 17.8 23.6 17.8Q35.3 17.8 40.3 25V19H52.5ZM12.3 47C12.3 56 17.8 61 26.1 61C34.5 61 40.5 55.8 40.5 46.8V43C40.5 34 34.8 28.7 26.1 28.7C17.8 28.7 12.3 34.1 12.3 43.1Z" fill-rule="evenodd"/>
+</g>
+</g>
+</g>
+</svg>
