@@ -13,11 +13,11 @@
   <link rel="alternate" hreflang="de" href="https://nervia.tech/de/">
   <link rel="alternate" hreflang="tg" href="https://nervia.tech/tj/">
   <link rel="alternate" hreflang="x-default" href="https://nervia.tech/en/">
-  <link rel="icon" href="/favicon.ico?v=9" sizes="32x32">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=9">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=9">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
-  <link rel="manifest" href="/site.webmanifest?v=9">
+  <link rel="icon" href="/favicon.ico?v=10" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=10">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=10">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=10">
+  <link rel="manifest" href="/site.webmanifest?v=10">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
@@ -27,7 +27,7 @@
   <meta property="og:title" content="Nervia — medtech, IT &amp; 3D for clinics">
   <meta property="og:description" content="Medical equipment service and ISO, clinic CRM and automation, 3D models for printing and visualization. Remote and on-site.">
   <meta property="og:url" content="https://nervia.tech/en/">
-  <meta property="og:image" content="https://nervia.tech/og-en.jpg?v=9">
+  <meta property="og:image" content="https://nervia.tech/og-en.jpg?v=10">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Nervia — medtech, IT &amp; 3D for clinics">
@@ -300,10 +300,14 @@ button { cursor: pointer; }
   .footer-bottom { flex-direction: column; }
   .footer-credit { margin-left: 0 !important; text-align: left; }
 }
-.photo--analyzer { align-self: start; }
-.photo--analyzer .photo-frame, .photo--analyzer .photo-frame img { flex: none; width: 100%; height: auto; min-height: 0; aspect-ratio: 1122 / 1402; }
-.photo--analyzer .person-photo { object-fit: cover; object-position: 50% 50%; }
-@media (max-width: 860px) { .photo--analyzer .photo-frame, .photo--analyzer .photo-frame img { min-height: 0; aspect-ratio: 1122 / 1402; } }
+.person { grid-template-columns: minmax(0, 1fr) clamp(300px, 27vw, 380px); align-items: stretch; }
+.photo--analyzer { display: flex; align-self: stretch; }
+.photo--analyzer .photo-frame { flex: 1; min-height: 340px; aspect-ratio: auto; }
+.photo--analyzer .person-photo { object-fit: cover; object-position: 50% 30%; }
+@media (max-width: 860px) {
+  .person { grid-template-columns: 1fr; }
+  .photo--analyzer .photo-frame { flex: none; width: 100%; min-height: 0; aspect-ratio: 1122 / 1402; }
+}
 .footer-langs { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; }
 .footer-langs a { color: #D5E1EA; font-size: .86rem; text-decoration: none; }
 .footer-langs a:hover, .footer-langs a[aria-current="page"] { color: #fff; text-decoration: underline; }
