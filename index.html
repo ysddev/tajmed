@@ -190,7 +190,11 @@ button { cursor: pointer; }
 .steps li { counter-increment: step; min-width: 0; padding: clamp(15px, 2.3vw, 26px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .steps li::before { content: counter(step, decimal-leading-zero); display: block; margin-bottom: 12px; color: var(--accent); font-size: .83rem; font-weight: 750; }
 .steps p { margin-top: 9px; color: var(--muted); font-size: .94rem; }
-.remote { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 24px; padding: clamp(21px, 3.4vw, 42px); border-radius: var(--radius); background: var(--tint); }
+.remote { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr) auto; align-items: center; gap: clamp(18px, 3vw, 36px); margin-top: 24px; padding: clamp(16px, 2.4vw, 28px); border-radius: var(--radius); background: var(--tint); }
+.remote-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+.direction-photo { margin: 0 0 14px; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--photo-bg); }
+.direction-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; object-position: var(--pos, center); }
+#three-d .direction-photo img { --pos: 30% 45%; }
 .remote p { max-width: 70ch; margin-top: 10px; color: var(--muted); }
 .remote .button { flex: none; }
 
@@ -235,7 +239,9 @@ button { cursor: pointer; }
   .direction-head { grid-template-columns: 1fr; }
   .credentials { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .remote, .partner { flex-direction: column; align-items: flex-start; }
+  .partner { flex-direction: column; align-items: flex-start; }
+  .remote { grid-template-columns: 1fr; justify-items: start; }
+  .direction-photo img { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 540px) {
   .container { width: calc(100% - 36px); }
@@ -329,6 +335,9 @@ button { cursor: pointer; }
             </div>
             <p>Чтобы техника работала без простоев, а лаборатория проходила аккредитацию.</p>
           </div>
+          <figure class="direction-photo">
+            <img src="img/engineering-800.webp" srcset="img/engineering-800.webp 800w, img/engineering-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" width="1600" height="800" alt="Операционная с медицинским оборудованием: светильники, консоли, мониторы и операционный стол" loading="lazy" decoding="async">
+          </figure>
           <div class="service-list">
             <article class="service-card">
               <div class="service-head">
@@ -373,6 +382,9 @@ button { cursor: pointer; }
             </div>
             <p>Чтобы пациенты записывались сами, приходили вовремя и возвращались.</p>
           </div>
+          <figure class="direction-photo">
+            <img src="img/digital-800.webp" srcset="img/digital-800.webp 800w, img/digital-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" width="1600" height="800" alt="Врач показывает пациенту снимки МРТ на планшете в кабинете клиники" loading="lazy" decoding="async">
+          </figure>
           <div class="service-list">
             <article class="service-card">
               <div class="service-head">
@@ -418,6 +430,9 @@ button { cursor: pointer; }
             </div>
             <p>От снимка, чертежа или фото — до готового файла для печати или анимации.</p>
           </div>
+          <figure class="direction-photo">
+            <img src="img/three-d-800.webp" srcset="img/three-d-800.webp 800w, img/three-d-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" width="1600" height="800" alt="3D-принтер печатает деталь в мастерской" loading="lazy" decoding="async">
+          </figure>
           <div class="service-list">
             <article class="service-card">
               <div class="service-head">
@@ -536,7 +551,8 @@ button { cursor: pointer; }
           <li><h3>Работа</h3><p>Выполняем согласованное и передаём результат с документами.</p></li>
         </ol>
         <article class="remote">
-          <div>
+          <img class="remote-photo" src="img/remote-600.webp" srcset="img/remote-600.webp 600w, img/remote-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 360px" width="1200" height="800" alt="Специалист консультирует по видеосвязи с ноутбука" loading="lazy" decoding="async">
+          <div class="remote-copy">
             <h3>Что прислать для быстрого старта</h3>
             <p>По оборудованию — модель прибора, код ошибки и фото панели. По IT — описание текущих систем и задачи. По 3D — снимки DICOM, чертёж или фото детали с размерами. Изучим, ответим в WhatsApp или по телефону и согласуем план.</p>
           </div>
