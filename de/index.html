@@ -6,18 +6,18 @@
   <title>Nervia – Medizintechnik-Service, Klinik-IT und 3D</title>
   <meta name="description" content="Reparatur von Medizintechnik, Akkreditierung nach ISO 15189, CRM und Automatisierung für Kliniken, 3D-Modelle aus CT und MRT. Weltweit remote, vor Ort nach Absprache.">
   <meta name="keywords" content="Medizintechnik Reparatur,Medizintechnik Service,ISO 15189 Akkreditierung Beratung,ISO 17025,CRM für Praxis,Klinik Automatisierung,PACS Anbindung,DICOM zu STL,3D-Druck Medizin">
-  <meta name="theme-color" content="#F5F8FD">
+  <meta name="theme-color" content="#F6FAFC">
   <link rel="canonical" href="https://nervia.tech/de/">
   <link rel="alternate" hreflang="ru" href="https://nervia.tech/">
   <link rel="alternate" hreflang="en" href="https://nervia.tech/en/">
   <link rel="alternate" hreflang="de" href="https://nervia.tech/de/">
   <link rel="alternate" hreflang="tg" href="https://nervia.tech/tj/">
   <link rel="alternate" hreflang="x-default" href="https://nervia.tech/en/">
-  <link rel="icon" href="/favicon.ico?v=6" sizes="32x32">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=6">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=6">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
-  <link rel="manifest" href="/site.webmanifest?v=6">
+  <link rel="icon" href="/favicon.ico?v=8" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=8">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=8">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8">
+  <link rel="manifest" href="/site.webmanifest?v=8">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:locale:alternate" content="ru_RU">
@@ -27,7 +27,7 @@
   <meta property="og:title" content="Nervia – Medizintechnik, IT und 3D für Kliniken">
   <meta property="og:description" content="Medizintechnik-Service und ISO, CRM und Automatisierung für Kliniken, 3D-Modelle für Druck und Visualisierung. Remote und vor Ort.">
   <meta property="og:url" content="https://nervia.tech/de/">
-  <meta property="og:image" content="https://nervia.tech/og-de.jpg?v=6">
+  <meta property="og:image" content="https://nervia.tech/og-de.jpg?v=8">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Nervia – Medizintechnik, IT und 3D für Kliniken">
@@ -41,19 +41,19 @@
   --radius: 18px;
   --header-height: 74px;
   --mobile-bar: 62px;
-  --bg: #F5F8FD;
+  --bg: #F6FAFC;
   --panel: #FFFFFF;
   --ink: #122D49;
-  --muted: #46607A;
-  --accent: #2563EB;
-  --cta: #2563EB;
+  --muted: #435E72;
+  --accent: #087584;
+  --cta: #006B64;
   --cta-ink: #FFFFFF;
-  --line: #D7E3F3;
-  --control-line: #8197B3;
-  --focus: #2563EB;
-  --tint: #EAF1FE;
-  --hero-bg: #EEF4FD;
-  --photo-bg: #E1EBFA;
+  --line: #CDE0E8;
+  --control-line: #7999A8;
+  --focus: #1468A0;
+  --tint: #E5F4F6;
+  --hero-bg: #EDF6FA;
+  --photo-bg: #DCEFF2;
 }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + 20px); }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.6 var(--sans); }
@@ -102,7 +102,7 @@ button { cursor: pointer; }
 .button:disabled { opacity: .55; cursor: default; transform: none; }
 .mobile-contact { display: none; }
 
-.hero { background: linear-gradient(119deg, #F5F8FD 15%, var(--hero-bg) 76%, #E3ECFB); }
+.hero { background: linear-gradient(119deg, #F6FAFC 15%, var(--hero-bg) 76%, #E0F0F6); }
 .hero-inner { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(28px, 4vw, 66px); align-items: center; padding-block: 82px 95px; }
 .hero-copy { min-width: 0; }
 .eyebrow { margin-bottom: 21px; color: var(--accent); font-size: .83rem; font-weight: 750; letter-spacing: .08em; line-height: 1.35; text-transform: uppercase; }
@@ -118,10 +118,10 @@ button { cursor: pointer; }
 .photo-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, center); }
 .photo figcaption { margin-top: 8px; color: var(--muted); font-size: .84rem; line-height: 1.35; }
 .photo--hero { padding: 0 0 13px 13px; }
-.photo--hero::before { content: ""; position: absolute; inset: 14px 14px 30px 0; border: 1px solid #93B4F0; border-radius: 21px; }
+.photo--hero::before { content: ""; position: absolute; inset: 14px 14px 30px 0; border: 1px solid #78B9BF; border-radius: 21px; }
 .photo--hero .photo-frame { aspect-ratio: 4 / 5; border-radius: 21px; box-shadow: 0 24px 60px #12354C22; }
 .hero-badge { position: absolute; z-index: 2; display: flex; align-items: center; gap: 9px; margin: 0; padding: 11px 15px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); box-shadow: 0 12px 32px #12354C1F; color: var(--ink); font-size: .84rem; font-weight: 700; line-height: 1.3; }
-.hero-badge span { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #3B82F6; box-shadow: 0 0 0 4px #3B82F626; }
+.hero-badge span { flex: none; width: 9px; height: 9px; border-radius: 50%; background: #18B27A; box-shadow: 0 0 0 4px #18B27A26; }
 .hero-badge--top { top: 28px; left: -26px; }
 .hero-badge--bottom { right: -18px; bottom: 44px; flex-direction: column; align-items: flex-start; gap: 2px; font-weight: 600; color: var(--muted); }
 .hero-badge--bottom b { color: var(--accent); font-size: .95rem; }
@@ -137,12 +137,12 @@ button { cursor: pointer; }
 .direction + .direction { margin-top: clamp(56px, 7vw, 96px); }
 .direction-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 40px; align-items: end; margin-bottom: 22px; }
 .direction-tag { display: inline-flex; gap: 10px; align-items: center; margin-bottom: 10px; color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.direction-tag b { display: grid; place-items: center; min-width: 34px; height: 24px; border: 1px solid #A7C2F2; border-radius: 999px; font-size: .72rem; }
+.direction-tag b { display: grid; place-items: center; min-width: 34px; height: 24px; border: 1px solid #8AC7CD; border-radius: 999px; font-size: .72rem; }
 .direction-head h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); letter-spacing: -.03em; }
 .direction-head p { color: var(--muted); }
 .service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .service-card { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: clamp(20px, 2.4vw, 30px); border: 1px solid var(--line); border-radius: 16px; background: var(--panel); transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
-.service-card:hover { border-color: #A7C2F2; box-shadow: 0 14px 34px #12354C12; transform: translateY(-2px); }
+.service-card:hover { border-color: #8AC7CD; box-shadow: 0 14px 34px #12354C12; transform: translateY(-2px); }
 .service-head h4 { margin-bottom: 10px; font-size: clamp(1.08rem, 1.6vw, 1.24rem); letter-spacing: -.01em; }
 .service-card p { color: var(--muted); max-width: 62ch; font-size: .97rem; }
 .modes { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
@@ -157,7 +157,7 @@ button { cursor: pointer; }
 .direction-note { display: flex; gap: 10px; align-items: baseline; margin-top: 12px; color: var(--muted); font-size: .86rem; }
 .direction-note::before { content: "i"; display: grid; place-items: center; flex: none; width: 18px; height: 18px; border: 1px solid var(--control-line); border-radius: 50%; font-size: .7rem; font-weight: 700; font-style: italic; }
 
-.team { background: #EEF3FB; }
+.team { background: #EAF3F8; }
 .person { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: clamp(24px, 5vw, 76px); align-items: stretch; }
 .person-name { margin-bottom: 4px; font-size: clamp(1.4rem, 2.4vw, 1.9rem); letter-spacing: -.03em; }
 .person-role { color: var(--accent); font-weight: 700; }
@@ -217,7 +217,7 @@ button { cursor: pointer; }
 .footer-col a { color: #D5E1EA; text-decoration: none; }
 .footer-col a:hover { color: #fff; text-decoration: underline; }
 .footer-bottom { grid-column: 1 / -1; margin-top: 12px; padding-top: 22px; border-top: 1px solid #FFFFFF1F; color: #8FA6B6; font-size: .84rem; }
-.footer-bottom a { color: #8AB4FF; font-weight: 700; }
+.footer-bottom a { color: #5FD3CF; font-weight: 700; }
 
 @media (max-width: 1050px) {
   .container { width: calc(100% - 56px); }
@@ -290,7 +290,8 @@ button { cursor: pointer; }
 .currency-switch button[aria-pressed="true"] { border-color: var(--accent); background: var(--tint); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .currency-switch button b { font-weight: 800; }
 .section-heading .currency + .pricing-note { margin-top: 14px; }
-:root { --cta: #2563EB; --cta-hover: #1D4ED8; }
+:root { --cta: #122D49; --cta-hover: #0B3F5E; }
+.hero-badge span { background: var(--accent); box-shadow: 0 0 0 4px #08758426; }
 .button-primary:hover { background: var(--cta-hover); }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px; }
 .footer-bottom p { margin: 0; }
@@ -299,8 +300,10 @@ button { cursor: pointer; }
   .footer-bottom { flex-direction: column; }
   .footer-credit { margin-left: 0 !important; text-align: left; }
 }
-.photo--analyzer .person-photo { object-position: 50% 22%; }
-@media (max-width: 860px) { .photo--analyzer .photo-frame { aspect-ratio: 4 / 5; max-height: 640px; } }
+.photo--analyzer { align-self: start; }
+.photo--analyzer .photo-frame, .photo--analyzer .photo-frame img { flex: none; width: 100%; height: auto; min-height: 0; aspect-ratio: 1122 / 1402; }
+.photo--analyzer .person-photo { object-fit: cover; object-position: 50% 50%; }
+@media (max-width: 860px) { .photo--analyzer .photo-frame, .photo--analyzer .photo-frame img { min-height: 0; aspect-ratio: 1122 / 1402; } }
 .footer-langs { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; }
 .footer-langs a { color: #D5E1EA; font-size: .86rem; text-decoration: none; }
 .footer-langs a:hover, .footer-langs a[aria-current="page"] { color: #fff; text-decoration: underline; }
@@ -595,7 +598,7 @@ button { cursor: pointer; }
           </div>
           <figure class="photo photo--analyzer">
             <div class="photo-frame">
-              <img class="person-photo" src="/img/vafo-600.webp" srcset="/img/vafo-600.webp 600w, /img/vafo-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 520px" width="1200" height="1500" alt="Vafo Sherov — Biomedizintechniker" loading="lazy" decoding="async">
+              <img class="person-photo" src="/img/vafo-600.webp" srcset="/img/vafo-600.webp 600w, /img/vafo-1200.webp 1200w" sizes="(max-width: 860px) 100vw, 520px" width="1122" height="1402" alt="Vafo Sherov — Biomedizintechniker" loading="lazy" decoding="async">
             </div>
           </figure>
         </div>

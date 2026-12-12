@@ -2,14 +2,14 @@
 <rect width="128" height="128" rx="28" fill="#122D49"/>
 <g transform="translate(14 12) scale(0.84)">
 <path fill="#FFFFFF" d="M4 8 55 27 68 55 82 35 94 35 118 46 92 44 78 72 9 111 42 69 22 58Z"/>
-<path fill="#8AB4FF" d="M4 8 55 27 68 55Z"/>
+<path fill="#5FD3CF" d="M4 8 55 27 68 55Z"/>
 <path fill="#FFFFFF" d="M4 8 68 55 49 66Z"/>
-<path fill="#C3D8FF" d="M4 8 49 66 22 58Z"/>
-<path fill="#8AB4FF" d="M43 69 68 55 82 35 78 72Z"/>
+<path fill="#A8ECE8" d="M4 8 49 66 22 58Z"/>
+<path fill="#5FD3CF" d="M43 69 68 55 82 35 78 72Z"/>
 <path fill="#FFFFFF" d="M9 111 43 69 78 72Z"/>
-<path fill="#C3D8FF" d="M78 72 82 35 92 44Z"/>
+<path fill="#A8ECE8" d="M78 72 82 35 92 44Z"/>
 <path fill="#FFFFFF" d="M82 35H94L118 46 92 44Z"/>
-<path fill="#8AB4FF" d="M28 112 48 93 66 83 46 106Z"/>
+<path fill="#5FD3CF" d="M28 112 48 93 66 83 46 106Z"/>
 <circle cx="89.5" cy="39.2" r="2.6" fill="#122D49"/>
 </g>
 </svg>
