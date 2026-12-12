@@ -29,20 +29,20 @@
 {"@type":"ProfessionalService","@id":"https://nervia.tech/#service","name":"Nervia","url":"https://nervia.tech/","image":"https://nervia.tech/og.jpg","telephone":"+992888110028","email":"vafo000051@gmail.com","parentOrganization":{"@id":"https://nervia.tech/#org"},"address":{"@type":"PostalAddress","addressCountry":"TJ"},"areaServed":"Worldwide","availableLanguage":["ru","tg","en","de"],
 "hasOfferCatalog":{"@type":"OfferCatalog","name":"Услуги Nervia","itemListElement":[
 {"@type":"OfferCatalog","name":"Мединженерия","itemListElement":[
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Ремонт и обслуживание медицинского оборудования"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Экспертиза оборудования перед покупкой"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Подготовка лаборатории к аккредитации ISO 15189, ISO/IEC 17025, ISO/IEC 17043"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Техническая документация и перевод EN/DE"}}]},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Ремонт и обслуживание медицинского оборудования"},"priceSpecification":{"@type":"PriceSpecification","minPrice":10000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Экспертиза оборудования перед покупкой"},"priceSpecification":{"@type":"PriceSpecification","minPrice":15000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Подготовка лаборатории к аккредитации ISO 15189, ISO/IEC 17025, ISO/IEC 17043"},"priceSpecification":{"@type":"PriceSpecification","minPrice":40000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Техническая документация и перевод EN/DE"},"priceSpecification":{"@type":"PriceSpecification","minPrice":10000,"priceCurrency":"RUB"}}]},
 {"@type":"OfferCatalog","name":"IT и автоматизация","itemListElement":[
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"CRM для клиники"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Автоматизация и чат-боты для клиник"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"МИС, PACS и интеграция оборудования"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Сайты и продвижение для клиник"}}]},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"CRM для клиники"},"priceSpecification":{"@type":"PriceSpecification","minPrice":30000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Автоматизация и чат-боты для клиник"},"priceSpecification":{"@type":"PriceSpecification","minPrice":15000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"МИС, PACS и интеграция оборудования"},"priceSpecification":{"@type":"PriceSpecification","minPrice":50000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Сайты и продвижение для клиник"},"priceSpecification":{"@type":"PriceSpecification","minPrice":15000,"priceCurrency":"RUB"}}]},
 {"@type":"OfferCatalog","name":"3D","itemListElement":[
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Анатомические 3D-модели по КТ и МРТ"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"Детали для медтехники на 3D-принтере"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D-моделирование для печати"}},
-{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D-визуализация медицинских процессов"}}]}
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Анатомические 3D-модели по КТ и МРТ"},"priceSpecification":{"@type":"PriceSpecification","minPrice":15000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Детали для медтехники на 3D-принтере"},"priceSpecification":{"@type":"PriceSpecification","minPrice":10000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D-моделирование для печати"},"priceSpecification":{"@type":"PriceSpecification","minPrice":10000,"priceCurrency":"RUB"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D-визуализация медицинских процессов"},"priceSpecification":{"@type":"PriceSpecification","minPrice":20000,"priceCurrency":"RUB"}}]}
 ]}}
 ]}
   </script>
@@ -88,6 +88,7 @@ button { cursor: pointer; }
 .section { padding-block: clamp(64px, 7vw, 106px); }
 .section-heading { margin-bottom: clamp(24px, 4vw, 48px); }
 .section-heading p { max-width: 52ch; margin-top: 12px; color: var(--muted); }
+.section-heading .pricing-note { max-width: 70ch; margin-top: 16px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); font-size: .92rem; }
 .skip { position: fixed; z-index: 20; top: 8px; left: 8px; padding: 8px 12px; background: var(--panel); transform: translateY(-150%); }
 .skip:focus { transform: none; }
 
@@ -161,14 +162,18 @@ button { cursor: pointer; }
 .service-card p { color: var(--muted); max-width: 62ch; font-size: .97rem; }
 .modes { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
 .modes li { padding: 4px 9px; color: var(--accent); border-radius: 999px; background: var(--tint); font-size: .72rem; font-weight: 700; line-height: 1.35; }
-.service-action { display: block; margin-top: auto; padding-top: 4px; color: var(--accent); font-weight: 750; line-height: 1.45; }
+.service-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
+.price { display: grid; gap: 2px; margin: 0; }
+.price b { color: var(--ink); font-size: 1.22rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
+.price span { color: var(--muted); font-size: .8rem; }
+.service-action { display: block; color: var(--accent); font-weight: 750; line-height: 1.45; text-align: right; }
 .service-action span { margin-left: 6px; white-space: nowrap; }
 .service-action:hover { text-decoration-thickness: 2px; }
 .direction-note { display: flex; gap: 10px; align-items: baseline; margin-top: 12px; color: var(--muted); font-size: .86rem; }
 .direction-note::before { content: "i"; display: grid; place-items: center; flex: none; width: 18px; height: 18px; border: 1px solid var(--control-line); border-radius: 50%; font-size: .7rem; font-weight: 700; font-style: italic; }
 
 .team { background: #EAF3F8; }
-.person { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: clamp(24px, 5vw, 76px); align-items: start; }
+.person { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: clamp(24px, 5vw, 76px); align-items: stretch; }
 .person-name { margin-bottom: 4px; font-size: clamp(1.4rem, 2.4vw, 1.9rem); letter-spacing: -.03em; }
 .person-role { color: var(--accent); font-weight: 700; }
 .timeline ol { padding: 0; margin: 23px 0 0; list-style: none; }
@@ -178,20 +183,23 @@ button { cursor: pointer; }
 .date { color: var(--accent); font-size: .83rem; font-weight: 750; }
 .timeline h4 { margin: 5px 0 6px; }
 .timeline li > p:last-child, .credential li, .credential p:not(.date) { color: var(--muted); }
-.photo--analyzer .photo-frame { aspect-ratio: 6 / 5; }
-.credentials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(30px, 5vw, 54px); align-items: start; }
+.photo--analyzer { display: flex; }
+.photo--analyzer .photo-frame { flex: 1; aspect-ratio: auto; min-height: 320px; }
+.credentials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: clamp(30px, 5vw, 54px); align-items: stretch; }
 .credential { min-width: 0; padding: clamp(18px, 2.4vw, 28px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .credential h4 { margin-bottom: 13px; }
 .credential p + p, .credential li + li { margin-top: 8px; }
 .credential strong { color: var(--ink); }
 .credential ul { margin: 0; padding-left: 1.15em; }
-.photo--certificate .photo-frame { aspect-ratio: 1.55; --pos: 50% 0; }
+.photo--certificate { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.photo--certificate .photo-frame { flex: 1; min-height: 190px; aspect-ratio: auto; border: 0; border-radius: 0; --pos: 50% 0; }
+.photo--certificate figcaption { margin: 0; padding: 12px 18px; border-top: 1px solid var(--line); font-weight: 650; }
 .partner { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 16px; padding: clamp(21px, 3.4vw, 38px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .partner p { max-width: 68ch; margin-top: 8px; color: var(--muted); }
 .partner .button { flex: none; }
 
 .steps { counter-reset: step; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding: 0; margin: 0; }
-.steps li { counter-increment: step; min-width: 0; padding: clamp(15px, 2.3vw, 26px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.steps li { counter-increment: step; min-width: 0; height: 100%; padding: clamp(15px, 2.3vw, 26px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
 .steps li::before { content: counter(step, decimal-leading-zero); display: block; margin-bottom: 12px; color: var(--accent); font-size: .83rem; font-weight: 750; }
 .steps p { margin-top: 9px; color: var(--muted); font-size: .94rem; }
 .remote { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr) auto; align-items: center; gap: clamp(18px, 3vw, 36px); margin-top: 24px; padding: clamp(16px, 2.4vw, 28px); border-radius: var(--radius); background: var(--tint); }
@@ -272,6 +280,9 @@ button { cursor: pointer; }
   .facts { margin-top: -21px; }
   .stats div { padding: 13px 10px; }
   .service-list { grid-template-columns: 1fr; gap: 10px; }
+  .service-action { text-align: left; }
+  .service-foot { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .photo--analyzer .photo-frame { min-height: 0; aspect-ratio: 6 / 5; }
   .service-card { gap: 12px; }
   .credentials, .form-pair { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
@@ -344,6 +355,7 @@ button { cursor: pointer; }
         <div class="section-heading">
           <h2 id="services-title">Три направления — одна команда</h2>
           <p>Выберите задачу, и мы подскажем первый шаг. Большая часть работы идёт дистанционно, выезд — по согласованию.</p>
+          <p class="pricing-note">Цены — ориентир «от». Точную стоимость и сроки называем одной суммой до начала работ, после короткого уточнения задачи. Оценка бесплатная.</p>
         </div>
 
         <div class="direction" id="engineering">
@@ -364,7 +376,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li><li>С выездом</li></ul>
               </div>
               <p>Удалённая диагностика по фото, видео и кодам ошибок. По согласованию — выезд для ремонта, калибровки и поверки, подбор ЗИП и инструктаж персонала. КТ, рентген, маммографы, УЗИ, ЭКГ, лабораторная техника.</p>
-              <a class="service-action" href="#request" data-service="Ремонт и обслуживание медоборудования">Разобраться с неисправностью<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 10 000 ₽</b><span>онлайн-диагностика · выезд по смете</span></p>
+                <a class="service-action" href="#request" data-service="Ремонт и обслуживание медоборудования">Разобраться с неисправностью<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -372,7 +387,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Подбор оборудования под задачи клиники, проверка коммерческих предложений поставщиков, техническое задание для закупки или тендера.</p>
-              <a class="service-action" href="#request" data-service="Экспертиза перед покупкой">Проверить предложение<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 15 000 ₽</b><span>за одну закупку</span></p>
+                <a class="service-action" href="#request" data-service="Экспертиза перед покупкой">Проверить предложение<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -380,7 +398,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Аудит документов и стандартных операционных процедур (СОП) по ISO 15189, ISO/IEC 17025 и ISO/IEC 17043. Покажем, что доработать к оценке.</p>
-              <a class="service-action" href="#request" data-service="Аккредитация лабораторий">Выяснить, что доработать<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 40 000 ₽</b><span>аудит документов и СОП</span></p>
+                <a class="service-action" href="#request" data-service="Аккредитация лабораторий">Выяснить, что доработать<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -388,7 +409,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Графики ТО и поверок, журналы, СОП, паспорта оборудования. Перевод инструкций и сертификатов с английского и немецкого.</p>
-              <a class="service-action" href="#request" data-service="Документация и технический перевод">Оценить объём работ<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 10 000 ₽</b><span>комплект документов</span></p>
+                <a class="service-action" href="#request" data-service="Документация и технический перевод">Оценить объём работ<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
           </div>
         </div>
@@ -411,7 +435,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Онлайн-запись, карточки пациентов, воронка обращений и отчёты по источникам. Настраиваем готовые CRM или делаем свою под процессы клиники.</p>
-              <a class="service-action" href="#request" data-service="CRM для клиники">Подобрать CRM<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 30 000 ₽</b><span>настройка под ключ</span></p>
+                <a class="service-action" href="#request" data-service="CRM для клиники">Подобрать CRM<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -419,7 +446,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Напоминания о приёме в WhatsApp и Telegram, приглашения на повторный визит, сбор отзывов, бот для записи и ответов на частые вопросы.</p>
-              <a class="service-action" href="#request" data-service="Автоматизация и чат-боты">Автоматизировать запись<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 15 000 ₽</b><span>бот или сценарий</span></p>
+                <a class="service-action" href="#request" data-service="Автоматизация и чат-боты">Автоматизировать запись<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -427,7 +457,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Внедрение МИС/HIS, EAM и PACS, подключение медицинского оборудования к системам клиники, отчёты и дашборды для руководителя.</p>
-              <a class="service-action" href="#request" data-service="МИС, PACS и интеграция оборудования">Обсудить интеграцию<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 50 000 ₽</b><span>по итогам обследования</span></p>
+                <a class="service-action" href="#request" data-service="МИС, PACS и интеграция оборудования">Обсудить интеграцию<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -435,7 +468,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Сайты для клиник и медицинских компаний, SEO и реклама в поиске — чтобы пациенты и партнёры находили вас сами.</p>
-              <a class="service-action" href="#request" data-service="Сайты и продвижение">Спланировать сайт<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 15 000 ₽</b><span>сайт под ключ</span></p>
+                <a class="service-action" href="#request" data-service="Сайты и продвижение">Спланировать сайт<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
           </div>
           <p class="direction-note">Данные пациентов храним в сервисах с серверами в нужной стране — с учётом местных законов о персональных данных.</p>
@@ -459,7 +495,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Переводим снимки DICOM в 3D-модель (STL) для планирования операций, обучения и объяснения пациенту. Ортопедия, челюстно-лицевая зона, сосуды.</p>
-              <a class="service-action" href="#request" data-service="Анатомические модели по КТ и МРТ">Обсудить модель<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 15 000 ₽</b><span>модель STL</span></p>
+                <a class="service-action" href="#request" data-service="Анатомические модели по КТ и МРТ">Обсудить модель<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -467,7 +506,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Моделируем пластиковые крышки, держатели, заглушки и корпусные детали, которые долго ждать от производителя или дорого покупать.</p>
-              <a class="service-action" href="#request" data-service="Детали для медтехники на 3D-принтере">Прислать фото детали<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 10 000 ₽</b><span>модель детали</span></p>
+                <a class="service-action" href="#request" data-service="Детали для медтехники на 3D-принтере">Прислать фото детали<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -475,7 +517,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Моделирование в Blender и CAD по чертежу, эскизу или фото. Чиним STL-файлы, которые не печатаются: дыры в сетке, вывернутые нормали, тонкие стенки.</p>
-              <a class="service-action" href="#request" data-service="3D-модели для печати">Сделать или починить модель<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 10 000 ₽</b><span>модель или починка</span></p>
+                <a class="service-action" href="#request" data-service="3D-модели для печати">Сделать или починить модель<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
             <article class="service-card">
               <div class="service-head">
@@ -483,7 +528,10 @@ button { cursor: pointer; }
                 <ul class="modes" aria-label="Формат работы"><li>Дистанционно</li></ul>
               </div>
               <p>Изображения и анимации ортопедических и патологических процессов для обучения, презентаций, сайтов и соцсетей клиник.</p>
-              <a class="service-action" href="#request" data-service="3D-визуализация процессов">Обсудить визуализацию<span aria-hidden="true">↗</span></a>
+              <div class="service-foot">
+                <p class="price"><b>от 20 000 ₽</b><span>изображения или анимация</span></p>
+                <a class="service-action" href="#request" data-service="3D-визуализация процессов">Обсудить визуализацию<span aria-hidden="true">↗</span></a>
+              </div>
             </article>
           </div>
           <p class="direction-note">Модели предназначены для планирования, обучения и визуализации и не являются медицинскими изделиями.</p>
